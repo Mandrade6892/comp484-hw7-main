@@ -4,7 +4,12 @@
 # - lightcoral
 # - coral
 */
-
+html {
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
 /* fonts */
 .fjalla-one {
     font-family: 'Fjalla One', sans-serif;
@@ -23,29 +28,44 @@
     max-width: 950px;
     margin: 0 auto;
     padding: 50px;
+    overflow: hidden;
+}
+.column-narrow {
+    width: 30%;
+    float: left;
+    padding-right: 3%;
+    min-height: 175px;
+}
+.column-wide {
+    width: 70%;
+    float: left;
+    min-height: 225px;
 }
 body {
     font-family: "PT Serif";
     font-size: medium;
     font-weight: 500;
     background-color: wheat;
+    margin: 0;
 }
 
 
-Header{
+header{
     font-family: "PT Serif";
     font-size: medium;
     font-weight: 500;
     background-color: wheat;
 }
 .profile-img {
-    border-radius: 1%;
-    border: 5px solid coral;
-    float: left;
-    margin-bottom: 50px;
+border-radius: 50%;
+/* border: 5px solid coral;
+float: left;
+margin-bottom: 50px;
+    */
     
 }
-Footer {
+
+footer {
     font-family: "PT Serif";
     font-size: medium;
     font-weight: 500;
@@ -75,17 +95,12 @@ section {
 
 
 
-h1{
+h1, h2{
     font-family: "Fjalla One";
     background-color: coral;
     margin: 0;
 }
 
-h2{
-    font-family: "Fjalla One";
-    background-color: coral;
-    margin: 0;
-}
 
 
 
